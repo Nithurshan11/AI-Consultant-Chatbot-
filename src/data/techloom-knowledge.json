@@ -1,0 +1,98 @@
+{
+  "company": {
+    "name": "AI Consultant Chatbot POC",
+    "tagline": "Consultative guidance for modern business software solutions",
+    "summary": "This AI consultant chatbot POC helps businesses explore ERP, POS, and custom SaaS solutions. It is positioned as a consulting-led assistant that guides users toward the right service fit."
+  },
+  "services": [
+    {
+      "id": "erp",
+      "name": "ERP",
+      "shortDescription": "A unified enterprise resource planning solution for managing finance, inventory, procurement, and operational visibility.",
+      "bestFor": [
+        "Businesses that need a single operational source of truth",
+        "Teams looking to reduce manual coordination across departments",
+        "Organizations that want better visibility into inventory and finance"
+      ],
+      "capabilities": [
+        "Inventory and stock tracking",
+        "Procurement workflow support",
+        "Finance and operational visibility",
+        "Process standardization across teams"
+      ],
+      "deliveryModel": "Consultative implementation tailored to the client's operating model.",
+      "keywords": [
+        "erp",
+        "enterprise resource planning",
+        "inventory",
+        "procurement",
+        "finance",
+        "operations"
+      ]
+    },
+    {
+      "id": "pos",
+      "name": "POS",
+      "shortDescription": "A point-of-sale solution designed to support smooth transactions and connect sales activity with back-office operations.",
+      "bestFor": [
+        "Businesses that need a modern checkout experience",
+        "Teams that want better connection between sales and inventory",
+        "Operators looking for real-time transaction visibility"
+      ],
+      "capabilities": [
+        "Transaction processing",
+        "Sales activity tracking",
+        "Inventory-linked sales visibility",
+        "Operational reporting support"
+      ],
+      "deliveryModel": "Configured around the client's retail or transaction workflow requirements.",
+      "keywords": [
+        "pos",
+        "point of sale",
+        "checkout",
+        "transactions",
+        "sales",
+        "retail"
+      ]
+    },
+    {
+      "id": "custom-saas",
+      "name": "Custom SaaS",
+      "shortDescription": "Bespoke SaaS products designed around a client's exact workflow, user needs, and scalability goals.",
+      "bestFor": [
+        "Companies with processes that off-the-shelf software does not fit well",
+        "Teams launching a new digital product",
+        "Businesses that need custom workflows or differentiated user experiences"
+      ],
+      "capabilities": [
+        "Workflow-tailored application design",
+        "Scalable product architecture",
+        "Client-specific feature planning",
+        "Custom user experience design"
+      ],
+      "deliveryModel": "Built collaboratively with stakeholders based on business goals and implementation requirements.",
+      "keywords": [
+        "custom saas",
+        "saas",
+        "custom software",
+        "bespoke",
+        "product development",
+        "workflow"
+      ]
+    }
+  ],
+  "routing": {
+    "generalInquiryDefinition": "Questions about available services, fit, capabilities, and which offering may suit a business need.",
+    "supportRequestDefinition": "Requests for troubleshooting, bug fixing, implementation-specific help, account issues, or technical details not present in this file.",
+    "contactPrompt": "Please share your name, work email, company, and a short description of what you need. Our team can follow up directly."
+  },
+  "guardrails": {
+    "disallowedClaims": [
+      "Specific pricing",
+      "Custom implementation timelines",
+      "Named integrations not listed here",
+      "Service-level agreements",
+      "Technical architecture details beyond the listed capabilities"
+    ]
+  }
+}
